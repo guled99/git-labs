@@ -1,1 +1,1 @@
-hotfix appiled
+hotfix config for prod
